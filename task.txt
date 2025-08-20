@@ -1,0 +1,13 @@
+products(name, quantity , image)
+    create
+    get : filter name(incontains), quantity(lte, gte)
+
+users(first_name , last_name , age , phone_number)
+    create
+    update
+    delete
+    get
+
+order(user_id , product_id , quantity)
+    create
+    delete
